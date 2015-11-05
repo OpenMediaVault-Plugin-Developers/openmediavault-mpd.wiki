@@ -4,6 +4,6 @@
 
 Some thoughts about what's missing, and what to add next:
 * A web-based client, probably ympd, that could run in another tab on the plugin settings page.
-ympd is not in the base Debian repository, possibly use this one: https://nyxi.eu/repository/
+ympd is not in the base Debian repository, consider using this to package and provide via omv-extras: http://git.kaliko.me/?p=ympd-debian.git;a=summary (also consider this fork of ympd: https://github.com/SuperBFG7/ympd)
 * Audio output configuration could be more sophisticated - plugin-specific options (that hide and reveal depending on selected plugin?), avoid mis-configurations such as choosing mixer for replay_gain_handler when mixer_type is null or none.
-* Locales/translations for languages other than English. This will probably be left for others to contribute...
+* Locales/translations for languages other than English (TODO via Transifex)
